@@ -1,0 +1,7 @@
+# Installation constraints for a new environment, not the historical experiment's lockfile.
+# Python >= 3.10 is required by the source annotations.
+numpy>=1.24,<3
+gymnasium>=0.29.1,<1.3
+stable-baselines3==2.7.0
+tensorboard>=2.12,<3
+# PyTorch is installed transitively by stable-baselines3.
